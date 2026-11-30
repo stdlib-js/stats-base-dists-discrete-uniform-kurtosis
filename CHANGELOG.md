@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-01)
+## Unreleased (2026-11-30)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`e9f5478`](https://github.com/stdlib-js/stdlib/commit/e9f5478602c7cfd211b79276e15ec5bdeecb4b57) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/kurtosis` [(#16985)](https://github.com/stdlib-js/stdlib/pull/16985) _(by Razeen Shaheed)_
 -   [`27b0b5b`](https://github.com/stdlib-js/stdlib/commit/27b0b5b83329de0427f317ecebe636e1b25c6e25) - **test:** migrate `stats/base/dists/discrete-uniform/kurtosis` to ULP-based assertions [(#15217)](https://github.com/stdlib-js/stdlib/pull/15217) _(by Athan Reines)_
 -   [`fd2d15a`](https://github.com/stdlib-js/stdlib/commit/fd2d15ac502fd4ecbb5e5a92b88f223a035c6917) - **chore:** update keywords [(#13496)](https://github.com/stdlib-js/stdlib/pull/13496) _(by Philipp Burckhardt)_
 -   [`e1dbf10`](https://github.com/stdlib-js/stdlib/commit/e1dbf101e15b1caf71e3dc24884869a23bd5b47e) - **docs:** fix notes concerning edge case behavior [(#12711)](https://github.com/stdlib-js/stdlib/pull/12711) _(by Philipp Burckhardt)_
@@ -29,10 +30,11 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   Vishal Gaikwad
 
 </section>
